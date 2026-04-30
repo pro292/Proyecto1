@@ -1,0 +1,14 @@
+.link-button {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--celeste-dark);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: transform 0.2s;
+}
+
+.link-button:hover {
+  text-decoration: underline;
+  transform: scale(1.05);
+}
